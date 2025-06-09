@@ -10,6 +10,7 @@ CAMRUCRAFT is designed to be a light(ish)weight, Vanilla+ modpack, focused on bu
 
 - [[Installation Guide]]
 - [[Recommended Settings]]
+- [[CAMRUCRAFT Server Rules]]
 
 ***
 
