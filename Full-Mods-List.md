@@ -201,4 +201,4 @@ Each mod listed contains a link to it's Modrinth or Curseforge page. This sectio
 
 This pack is designed to run as smoothly as possible on as many machines as it can, thanks to some performance-focused mods and a bit of config tweaking.
 
-If you're running on a lower-end system, try disabling shaders (see Recommended Settings) for the best experience.
+If you're running on a lower-end system, try disabling shaders (see [[Recommended Settings]]) for the best experience.
