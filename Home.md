@@ -8,8 +8,8 @@ CAMRUCRAFT is designed to be a light(ish)weight, Vanilla+ modpack, focused on bu
 
 ## Getting Started
 
-- Installation Guide
-- Recommended Settings
+- [[Installation Guide]]
+- [[Recommended Settings]]
 
 ***
 
@@ -18,7 +18,7 @@ CAMRUCRAFT is designed to be a light(ish)weight, Vanilla+ modpack, focused on bu
 - Core Mods Overview
 - World Generation Features
 - Quality of Life Tweaks
-- Full Mods List
+- [[Full Mods List]]
 
 ***
 
