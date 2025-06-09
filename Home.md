@@ -17,7 +17,7 @@ CAMRUCRAFT is designed to be a light(ish)weight, Vanilla+ modpack, focused on bu
 
 - [[Core Mods Overview]]
 - [[World Generation Features]]
-- Quality of Life Tweaks
+- [[Quality of Life Tweaks]]
 - [[Full Mods List]]
 
 ***
